@@ -3,4 +3,4 @@ Welcome to the test wiki!
 ##Welcome to my wiki
 yes
 
-[prova](y)
+[prova](second page)
